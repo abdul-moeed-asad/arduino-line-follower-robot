@@ -42,11 +42,12 @@ The implementation was developed through practical experimentation, hardware tes
 
 ## Robot Photographs
 
-![Arduino UNO line follower robot top view showing L298N motor driver, TT motors and battery holder](assets/robot-top-view.webp)
+![Arduino UNO line follower robot top view showing battery holder and DC geared motors](assets/robot-top-view.webp.jpeg)
 
-![Five-channel IR sensor line follower robot bottom view showing sensor arrangement and motor connections](assets/robot-bottom-view.webp)
+![Five-channel IR sensor line follower robot bottom view showing sensor arrangement and L298N motor driver](assets/robot-bottom-view.webp.jpeg)
 
-![Complete Arduino line follower robot assembled on an acrylic chassis](assets/robot-perspective-view.webp)
+![Complete Arduino line follower robot assembled on an acrylic chassis](assets/robot-perspective-view.webp.jpeg)
+
 
 ## Hardware Requirements
 
