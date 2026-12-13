@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the following metadata."
+title: "Arduino Line Follower Robot - 5 IR Sensors and L298N"
+type: software
+authors:
+  - family-names: Asad
+    given-names: Abdul Moeed
+repository-code: "https://github.com/abdul-moeed-asad/arduino-line-follower-robot"
+url: "https://github.com/abdul-moeed-asad/arduino-line-follower-robot"
+license: MIT
+abstract: "A hardware-tested Arduino line follower robot using Arduino UNO, L298N motor driver and five digital IR sensors, featuring rule-based feedback control, sharp turns, curved tracks, zigzag tracking and automatic line recovery."
+keywords:
+  - Arduino
+  - Arduino UNO
+  - Line Follower Robot
+  - L298N
+  - IR Sensors
+  - Robotics
+  - Embedded Systems
+  - Autonomous Robot
+  - Differential Drive
+  - Line Recovery
