@@ -1,0 +1,53 @@
+# Arduino Line Follower Robot
+
+> A hardware-tested, open-source Arduino UNO line follower robot using an L298N motor driver and five digital IR sensors, developed by Abdul Moeed Asad.
+
+This project provides complete Arduino source code, wiring connections, hardware requirements, sensor pattern logic, PWM motor control, speed configuration and automatic line recovery.
+
+The implementation uses rule-based feedback control without PID or external Arduino libraries.
+
+## Project Information
+
+- Author: Abdul Moeed Asad
+- License: MIT
+- Language: Arduino C++
+- Microcontroller: ATmega328P
+- Development board: Arduino UNO
+- Motor driver: L298N
+- Sensors: Five digital infrared sensors
+- Control method: Rule-based feedback control
+
+## Resources
+
+- [Project documentation](https://github.com/abdul-moeed-asad/arduino-line-follower-robot/blob/main/README.md): Complete hardware requirements, wiring, installation, algorithm explanation and frequently asked questions.
+- [Arduino source code](https://github.com/abdul-moeed-asad/arduino-line-follower-robot/blob/main/firmware/line_follower/line_follower.ino): Original hardware-tested firmware.
+- [Robot photographs](https://github.com/abdul-moeed-asad/arduino-line-follower-robot/tree/main/assets): Photographs of the physical robot.
+- [License](https://github.com/abdul-moeed-asad/arduino-line-follower-robot/blob/main/LICENSE): MIT open-source license.
+- [Author website](https://moeedasad.com): Developer portfolio.
+
+## Capabilities
+
+- Straight-line tracking
+- Sharp left and right turns
+- L-shaped and 90-degree turns
+- Curved and round tracks
+- Zigzag tracking
+- Automatic lost-line recovery
+- Configurable PWM motor speeds
+- Automatic stopping after recovery timeout
+- No PID tuning required
+- No external libraries required
+
+## Hardware Validation
+
+The firmware has been physically tested by the author on multiple student-built and competition line follower robots using compatible hardware.
+
+Performance depends on sensor calibration, motor characteristics, battery voltage and track conditions.
+
+## Intended Audience
+
+Robotics students, Arduino developers, engineering educators, hobbyists and robotics competition participants.
+
+## Limitations
+
+The implementation does not perform formal shortest-path optimization or maze solving. Different hardware configurations may require adjustments.
